@@ -1,0 +1,7 @@
+[
+  {"id":1,"name":"Fish Fry","category":"Sea Category","price":260.00,"quantity":16},
+  {"id":2,"name":"Biryani","category":"Indian","price":250.00,"quantity":30},
+  {"id":3,"name":"Mutton Curry","category":"Non-veg","price":380.00,"quantity":50},
+  {"id":4,"name":"Naan","category":"Breads","price":30.00,"quantity":100},
+  {"id":5,"name":"Kulcha","category":"Breads","price":35.00,"quantity":150}
+]
